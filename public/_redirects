@@ -1,0 +1,2 @@
+/api/payscript-proxy/* https://payscript.com.br/v2/:splat 200!
+/*    /index.html   200

@@ -1,0 +1,6 @@
+{
+  "name": "Velha Bet - Plataforma & Painel Master",
+  "description": "Plataforma de apostas moderna Velha Bet com Jogo da Velha, depósitos e saques instantâneos via PIX, histórico de partidas em tempo real, portal de afiliados e Painel Master Administrativo completo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

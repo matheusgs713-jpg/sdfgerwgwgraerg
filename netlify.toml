@@ -1,0 +1,15 @@
+[build]
+  publish = "dist"
+  command = "npm run build:client"
+
+[[redirects]]
+  from = "/api/payscript-proxy/*"
+  to = "https://payscript.com.br/v2/:splat"
+  status = 200
+  force = true
+  headers = {X-From = "Netlify"}
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
